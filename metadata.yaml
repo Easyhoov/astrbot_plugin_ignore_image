@@ -1,0 +1,5 @@
+name: astrbot_plugin_ignore_image
+display_name: 忽略图片消息
+desc: 群聊中纯图片消息不触发LLM，带文字的消息正常处理
+version: "1.0.0"
+author: Easyhoov
